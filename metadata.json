@@ -1,0 +1,5 @@
+{
+  "name": "Shopify CSV Migrator",
+  "description": "An intelligent tool to convert, clean, and map any CSV data into the strict Shopify Customer CSV import format using Gemini AI for smart column mapping.",
+  "requestFramePermissions": []
+}
